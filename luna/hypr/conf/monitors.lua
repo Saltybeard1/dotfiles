@@ -7,6 +7,13 @@ hl.monitor({
     position = "0x0",
     scale    = 1,
 })
+hl.monitor({
+    output   = "DP-1",              -- "" = auto (apply to all)
+    mode     = "2560x1440@144",
+    position = "0x0",
+    scale    = 1,
+})
+
 -- hl.monitor({
 --     output   = "HDMI-A-2",
 --     mode     = "1920x1080",
