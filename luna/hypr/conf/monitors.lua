@@ -8,7 +8,7 @@ hl.monitor({
     scale    = 1,
 })
 hl.monitor({
-    output   = "DP-1",              -- "" = auto (apply to all)
+    output   = "DP-3",              -- "" = auto (apply to all)
     mode     = "2560x1440@144",
     position = "0x0",
     scale    = 1,
